@@ -1,0 +1,8 @@
+//VARIABLE//
+new cat (name of variable) "hello wordl" (if its text goes ins tstering) 
+//VARIABLE//
+//COMMENT//
+catfood: (comment here) "catfood:" indicates it line its a comment, so ignore.
+//COMMENT//
+//print//
+catsays:"meowe" catfood: cat says its the equivalent of print so in here, we sa "meowe" and two dots "catsays:
